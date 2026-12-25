@@ -1,0 +1,83 @@
+{
+  "problem": 1210,
+  "title": "Dual-verified certification of D(n) = M(n) - sum_{p<n} 1/p < 1 for all 7 <= n <= 2,000,000",
+  "baseline": {
+    "epad_report": "n <= 1,000",
+    "backlands420_72xnjh": "n <= 100,000 (VERIFIED 2026-12-24; D(n)=1 at n=2,3,4,6; max above 15 is D(204)=0.969539)"
+  },
+  "frontier": {
+    "N": 2000000,
+    "extension_factor": 20,
+    "exact_equality_points_up_to_N": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "alerts_in_7_to_N": 0,
+    "max_D_above_15_location": 204,
+    "max_D_above_15_value": 0.969539,
+    "engine_a": {
+      "scale": "2^60",
+      "sieve": "SPF",
+      "floor_c": "1/5",
+      "dyadic_width": "dist/256 (exact <= 4096)",
+      "ascent_order": "ascending",
+      "alerts": 0,
+      "fallbacks": 0,
+      "max_all_ub": 0.969539,
+      "max_all_n": 204,
+      "max_gt100k_ub": 0.884269,
+      "max_gt100k_n": 102264,
+      "max_gt1m_ub": 0.843062,
+      "max_gt1m_n": 1108854,
+      "elapsed_s": 149.314
+    },
+    "engine_b": {
+      "scale": "2^56",
+      "sieve": "LPF",
+      "floor_c": "1/4",
+      "dyadic_width": "dist/512 (exact <= 8192)",
+      "ascent_order": "descending",
+      "alerts": 0,
+      "fallbacks": 0,
+      "max_all_ub": 0.978538,
+      "max_all_n": 294,
+      "max_gt100k_ub": 0.91524,
+      "max_gt100k_n": 102264,
+      "max_gt1m_ub": 0.877536,
+      "max_gt1m_n": 1108854,
+      "elapsed_s": 109.923
+    }
+  },
+  "spot_checks": [
+    {
+      "n": 204,
+      "ub_cap": 0.975
+    },
+    {
+      "n": 504,
+      "ub_cap": 0.963
+    },
+    {
+      "n": 1044,
+      "ub_cap": 0.948
+    },
+    {
+      "n": 24144,
+      "ub_cap": 0.923
+    },
+    {
+      "n": 102264,
+      "ub_cap": 0.889
+    },
+    {
+      "n": 1108854,
+      "ub_cap": 0.847
+    },
+    {
+      "n": 2000000,
+      "ub_cap": 0.461
+    }
+  ]
+}
