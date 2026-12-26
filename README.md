@@ -1,6 +1,6 @@
 # Erdős Problem #1210: Dual-Verified Certification of $D(n) < 1$ for All $7 \le n \le 2{,}000{,}000$
 
-**Status of Erdős Problem #1210:** Open (`erdosproblems.com/1210`). This repository establishes a **partial (finite-range) dual-verified computational result** certifying $D(n) < 1$ for every $7 \le n \le 2{,}000{,}000$ using 100% outward-rounded fixed-point integer Lagrangian dual certificates — extending the previous verified frontier (`backlands420`, $n \le 100{,}000$) by **20x** and the Erdős Problem a Day working report ($n \le 1{,}000$) by **2,000x**.
+**Status of Erdős Problem #1210:** Open (`erdosproblems.com/1210`). This repository establishes a **partial (finite-range) dual-verified computational result** certifying $D(n) < 1$ for every $7 \le n \le 2{,}000{,}000$ using 100% outward-rounded fixed-point integer Lagrangian dual certificates. Because **`backlands420`** had already reached **$n \le 300{,}000$** a few hours earlier (building on `backlands420`'s earlier $n \le 100{,}000$ submission `72xnjh`), the range $[7, 300{,}000]$ is an independent confirmation and **$(300{,}000, 2{,}000{,}000]$** is the newly certified range (extending past $300{,}000$ by $6.67\times$, and past the Erdős Problem a Day working report at $n \le 1{,}000$ by $2{,}000\times$).
 
 ## Problem Statement
 
@@ -14,9 +14,9 @@ Erdős Problem #1210 asks whether $D(n) \le O(1)$ uniformly for all $n$.
 
 Using two independent outward-rounded integer fixed-point Lagrangian dual engines (`SCALE = 2^{60}` and `SCALE = 2^{56}`), we certify unconditionally:
 
-- $D(n) = 1$ at $n \in \{2, 3, 4, 6\}$, and **$D(n) < 1$ for every integer $7 \le n \le 2{,}000{,}000$** (`0` alerts across all $1{,}999{,}994$ integers in both engines).
-- Combining with the exact small-$n$ values, the maximum of $D(n)$ for $16 \le n \le 2{,}000{,}000$ remains $D(204) = 0.969539\dots$ (matching `backlands420`, `erdosproblemaday.com/submission/72xnjh`).
-- Above $10^5$, the tightest certified upper bound is $D(n) \le 0.884269$ (at $n = 102{,}264$); above $10^6$, $D(n) \le 0.843062$ (at $n = 1{,}108{,}854$).
+- $D(n) = 1$ at $n \in \{2, 3, 4, 6\}$, and **$D(n) < 1$ for every integer $7 \le n \le 2{,}000{,}000$** (`0` alerts across all $1{,}999{,}994$ integers in both engines), independently confirming `backlands420` through $300{,}000$ and newly certifying the range **$(300{,}000, 2{,}000{,}000]$**.
+- **Certified upper bounds (not exact $D(n)$ maximization across all $n$):** Engine A's largest **certified upper bound** on $[7, 2{,}000{,}000]$ is **$D(204) \le 0.969539$** at $n = 204$ (note that `0.969539` is presented here strictly as Engine A's certified dual upper bound, matching the exact value reported by `backlands420` in `erdosproblemaday.com/submission/72xnjh`; **Engine B's largest certified upper bound sits at a different integer, $D(294) \le 0.978538$ at $n = 294$**).
+- Above $10^5$, Engine A's largest certified upper bound is $D(n) \le 0.884269$ at $n = 102{,}264$ (Engine B: $0.915240$ at $n = 102{,}264$); above $10^6$, Engine A's largest certified upper bound is $D(n) \le 0.843062$ at $n = 1{,}108{,}854$ (Engine B: $0.877536$ at $n = 1{,}108{,}854$).
 
 ## Exact Mathematical Reduction ($\sqrt{n}$ Composite Cutoff + Dyadic Prime Tail)
 

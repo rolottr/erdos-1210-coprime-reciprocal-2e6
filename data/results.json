@@ -3,11 +3,12 @@
   "title": "Dual-verified certification of D(n) = M(n) - sum_{p<n} 1/p < 1 for all 7 <= n <= 2,000,000",
   "baseline": {
     "epad_report": "n <= 1,000",
-    "backlands420_72xnjh": "n <= 100,000 (VERIFIED 2026-12-24; D(n)=1 at n=2,3,4,6; max above 15 is D(204)=0.969539)"
+    "backlands420_72xnjh": "n <= 100,000 (VERIFIED 2026-12-24; D(n)=1 at n=2,3,4,6; D(204)=0.969539)",
+    "backlands420_prior_300k": "n <= 300,000 (reached a few hours earlier; new certified range here is (300,000, 2,000,000])"
   },
   "frontier": {
     "N": 2000000,
-    "extension_factor": 20,
+    "new_range": "(300000, 2000000]",
     "exact_equality_points_up_to_N": [
       2,
       3,
@@ -15,8 +16,10 @@
       6
     ],
     "alerts_in_7_to_N": 0,
-    "max_D_above_15_location": 204,
-    "max_D_above_15_value": 0.969539,
+    "engine_a_max_certified_ub_n": 204,
+    "engine_a_max_certified_ub_value": 0.969539,
+    "engine_b_max_certified_ub_n": 294,
+    "engine_b_max_certified_ub_value": 0.978538,
     "engine_a": {
       "scale": "2^60",
       "sieve": "SPF",
