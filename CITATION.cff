@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this release if you use the proofs or verifiers."
+title: "Erdős #1210 · Coprime sets and shifted reciprocal sums"
+type: software
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+version: 0.2.0
+repository-code: "https://github.com/rolottr/erdos-1210-coprime-reciprocal-2e6"

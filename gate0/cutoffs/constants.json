@@ -1,0 +1,17 @@
+{
+  "constants": {
+    "admissible": 1403,
+    "crt": 88,
+    "gap": "40361/30030",
+    "limit": 14,
+    "pairs": 586,
+    "parity": 96,
+    "prob": "1/3",
+    "profiles": 24,
+    "resonance": 30030,
+    "single": 108,
+    "tail_endpoints": 36
+  },
+  "script": "verify.py",
+  "script_sha256": "2d6982b084d1d20746e6de4d99cb515ccc24ae160269ae86c72207c8aecaea0e"
+}

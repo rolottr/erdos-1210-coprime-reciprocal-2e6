@@ -1,0 +1,30 @@
+import Tail
+
+#print axioms Shifted.dual_iff
+#print axioms Shifted.shifted_eq
+#print axioms Shifted.saturated_iff
+#print axioms Shifted.extension
+#print axioms Shifted.minFac_injection
+#print axioms Shifted.prefix_exact
+#print axioms Shifted.prime_extension
+#print axioms Shifted.self_rough_gap
+#print axioms Shifted.paid_distances
+#print axioms Shifted.prime_specialization
+#print axioms Shifted.weight_values
+#print axioms Shifted.rough_shift_iff
+#print axioms Shifted.common_endpoint
+#print axioms Shifted.witnesses
+#print axioms Shifted.combined_compatible
+#print axioms Shifted.one_exception_gain
+#print axioms Shifted.heavy_class
+#print axioms Shifted.realize
+#print axioms Shifted.prefix_gap
+#print axioms Shifted.eligible_cost
+#print axioms Shifted.medium_bound
+#print axioms Shifted.hits_card
+#print axioms Shifted.sum_penalty
+#print axioms Shifted.one_endpoint
+#print axioms Shifted.tail_decomposition
+#print axioms Shifted.fixed_cutoff_gap
+#print axioms Shifted.cutoff_one
+#print axioms Shifted.no_fixed_cutoff
